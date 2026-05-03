@@ -1,0 +1,41 @@
+name: magic_calc
+description: Magic Calc – Type Anything, Get the Answer. Intelligent calculator + converter with offline storage.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Local storage (offline-first)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Date/time formatting
+  intl: ^0.19.0
+
+  # UI
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.3.0
+
+  # UUID for record IDs
+  uuid: ^4.3.3
+  math_expressions: ^3.1.0
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
