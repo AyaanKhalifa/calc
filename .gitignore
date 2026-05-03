@@ -1,4 +1,13 @@
-# Miscellaneous
+
+# Flutter
+build/
+dist/
+.dart_tool/
+.pub/
+.pub-cache/
+
+# Logs
+*.log# Miscellaneous
 *.class
 *.log
 *.pyc
